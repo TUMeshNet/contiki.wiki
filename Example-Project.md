@@ -1,0 +1,1 @@
+The following is the guide for the example flashing and testing. 
